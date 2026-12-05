@@ -1,0 +1,22 @@
+{
+	"name": "demo-adf-rahul",
+	"properties": {
+		"globalParameters": {
+			"email_recipient": {
+				"type": "string",
+				"value": "rahullj0909@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3ead408e-5c4d-42e8-ba17-7a3cad592e27",
+		"tenantId": "ea87d64b-d969-4afc-9cbf-3be417c4e8a3"
+	}
+}

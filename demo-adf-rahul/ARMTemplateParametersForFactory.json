@@ -5,9 +5,6 @@
 		"factoryName": {
 			"value": "demo-adf-rahul"
 		},
-		"LS_SQL_SERVER_password": {
-			"value": ""
-		},
 		"LS_ADLS_properties_typeProperties_url": {
 			"value": "https://demorahulnnd866adls.dfs.core.windows.net/"
 		},
@@ -25,6 +22,9 @@
 		},
 		"TGR_EVENT_SIMPLE_properties_typeProperties_scope": {
 			"value": "/subscriptions/88fb1a11-7ea1-4416-b9a7-2f9104066952/resourceGroups/test/providers/Microsoft.Storage/storageAccounts/demorahulnnd866adls"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://demo-rahulnnd.vault.azure.net/"
 		}
 	}
 }
